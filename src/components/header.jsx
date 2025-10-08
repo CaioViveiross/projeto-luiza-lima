@@ -13,11 +13,11 @@ export default function Header() {
         </div>
         <div className="flex gap-2">
             <ScreenShare className="text-white" size={28} />
-            <p className="text-xl font-bold w-56 text-center mb-4">Acesso vitalício ao curso</p>
+            <p className="text-xl font-bold w-48 text-center mb-4">7 dias de garantia</p>
         </div>
         <div className="flex gap-2">
             <FolderPen className="text-white" size={28} />
-            <p className="text-xl font-bold w-56 text-center mb-4">Acesso vitalício ao curso</p>
+            <p className="text-xl font-bold w-56 text-center mb-4">Ferramentas exclusivas</p>
         </div>
       </div>
       <button className="bg-gradiente-dourado text-black font-bold py-6 text-xl px-10 rounded-full mt-12 hover:scale-103 cursor-pointer transition-transform">Quero garantir minha vaga</button>
