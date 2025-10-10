@@ -44,7 +44,7 @@ export default function Header() {
 
       <button
         className="bg-gradiente-dourado text-black font-bold py-4 sm:py-5 md:py-6 text-lg sm:text-xl px-8 sm:px-10 rounded-full mt-10 sm:mt-12 hover:scale-103 cursor-pointer transition-transform"
-        onClick={() => (window.location.href = "https://chk.eduzz.com/4w6flkh6")}
+        onClick={() => (window.location.href = "https://chk.eduzz.com/KW8KQJED01")}
       >
         Quero garantir minha vaga
       </button>

@@ -56,7 +56,7 @@ export default function Section8() {
 
                 <button
                     className="bg-gradiente-dourado text-black font-bold py-4 text-lg sm:text-xl px-10 rounded-full mt-16 hover:scale-105 transition-transform cursor-pointer"
-                    onClick={() => (window.location.href = "https://chk.eduzz.com/4w6flkh6")}
+                    onClick={() => (window.location.href = "https://chk.eduzz.com/KW8KQJED01")}
                 >
                     Quero ser referência no digital
                 </button>

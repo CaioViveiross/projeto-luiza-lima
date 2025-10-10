@@ -193,7 +193,7 @@ export default function Section4() {
                         para atrair mais pacientes.
                     </p>
 
-                    <button className="bg-gradiente-dourado text-black font-bold py-3 px-8 text-base sm:text-lg md:text-xl rounded-full mt-8 hover:scale-105 transition-transform" onClick={() => (window.location.href = "https://chk.eduzz.com/4w6flkh6")}>
+                    <button className="bg-gradiente-dourado text-black font-bold py-3 px-8 text-base sm:text-lg md:text-xl rounded-full mt-8 hover:scale-105 transition-transform" onClick={() => (window.location.href = "https://chk.eduzz.com/KW8KQJED01")}>
                         Quero me posicionar no digital
                     </button>
 
