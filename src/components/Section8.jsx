@@ -22,35 +22,35 @@ export default function Section8() {
                     <div className="flex flex-col gap-2 items-center">
                         <div className="flex items-center gap-3">
                             <ScreenShare className="text-white" size={24} strokeWidth={1.5} />
-                            <p className="text-lg sm:text-xl font-semibold">Aulas práticas e objetivas</p>
+                            <p className="text-lg sm:text-xl font-semibold">7 dias de garantia</p>
                         </div>
                         <p className="text-base sm:text-lg text-center">
-                            Entenda a estratégia por trás de cada decisão, sem enrolação.
+                            Teste o curso por 7 dias. Se não for pra você, devolvemos 100% do valor.
                         </p>
                     </div>
 
                     <div className="flex flex-col gap-2 items-center">
                         <div className="flex items-center gap-3">
                             <FolderPen className="text-white" size={24} strokeWidth={1.5} />
-                            <p className="text-lg sm:text-xl font-semibold">Materiais de apoio</p>
+                            <p className="text-lg sm:text-xl font-semibold">Ferramentas exclusivas</p>
                         </div>
                         <p className="text-base sm:text-lg text-center">
-                            Modelos e referências para aplicar o método com clareza.
+                            Modelos de roteiros estratégicos, templates de Notion, Inteligência Artificial.
                         </p>
                     </div>
 
                     <div className="flex flex-col gap-2 items-center">
                         <div className="flex items-center gap-3">
                             <MessageCircleQuestionMark className="text-white" size={24} strokeWidth={1.5} />
-                            <p className="text-lg sm:text-xl font-semibold">Suporte direto</p>
+                            <p className="text-lg sm:text-xl font-semibold">Suporte para dúvidas</p>
                         </div>
                         <p className="text-base sm:text-lg text-center">
-                            Tire dúvidas com quem realmente entende da sua área.
+                            Conte com ajuda sempre que precisar. Estamos com você do início ao fim.
                         </p>
                     </div>
                 </div>
 
-                <p className="text-lg sm:text-xl mt-16 max-w-xl">
+                <p className="text-lg sm:text-xl mt-16 max-w-xl text-center">
                     Sua técnica já é impecável. Agora é hora de fazer o mundo enxergar isso.
                 </p>
 

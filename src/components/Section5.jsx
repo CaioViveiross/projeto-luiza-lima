@@ -27,8 +27,7 @@ export default function Section5() {
                     <div className="flex gap-4 flex-col md:flex-row-reverse items-center">
                         <p className="text-base sm:text-lg md:text-xl font-semibold">IA Script&Flow</p>
                         <p className="text-base sm:text-lg md:text-xl italic font-extralight">
-                            inteligência artificial pronta para escrever roteiros<br className="hidden md:block" />
-                            para Reels e stories que convertem
+                            inteligência artificial pronta para escrever roteiros para Reels e stories que convertem
                         </p>
                     </div>
                 </div>
