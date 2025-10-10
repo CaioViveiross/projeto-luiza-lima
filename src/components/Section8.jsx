@@ -2,43 +2,73 @@ import { FolderPen, MessageCircleQuestionMark, RotateCcw, ScreenShare } from "lu
 
 export default function Section8() {
     return (
-        <div className="flex pt-20 w-full justify-around pb-20">
-            <div className="flex items-center text-center mt-10 flex-col ">
-                <h1 className="font-titulo text-4xl max-w-3xl">Chegou a Hora de Ser Referência no Digital</h1>
-                <div className="grid grid-cols-2 grid-rows-2 gap-x-16 gap-y-8 mt-16">
-                    <div className="flex flex-col items-start justify-center gap-2 px-10 py-5 ">
-                        <div className="flex flex-row gap-2">
-                            <RotateCcw className="text-white inline" size={24} />
-                            <p className="text-xl font-semibold">Acesso vitalício ao curso</p>
+        <section className="flex flex-col-reverse md:flex-row justify-center items-center w-full gap-16 mt-40 md:mt-52 pb-40 px-6">
+            <div className="flex flex-col items-center text-center md:text-left mt-10 max-w-3xl">
+                <h1 className="font-titulo text-center text-2xl sm:text-3xl md:text-4xl leading-snug">
+                    Chegou a Hora de Ser Referência no Digital
+                </h1>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16 mt-16">
+                    <div className="flex flex-col gap-2 items-center">
+                        <div className="flex items-center gap-3">
+                            <RotateCcw className="text-white" size={24} strokeWidth={1.5} />
+                            <p className="text-lg sm:text-xl font-semibold">Acesso vitalício ao curso</p>
                         </div>
-                        <p className="text-xl w-74 text-start">Tenha acesso para sempre ao Feed&Flow e aprenda no seu ritmo.</p>
+                        <p className="text-base sm:text-lg text-center">
+                            Tenha acesso para sempre ao Feed&Flow e aprenda no seu ritmo.
+                        </p>
                     </div>
-                    <div className="flex flex-col items-start justify-center gap-2 px-10 py-5 ">
-                        <div className="flex flex-row gap-2">
-                            <ScreenShare className="text-white inline" size={24} />
-                            <p className="text-xl font-semibold">Acesso vitalício ao curso</p>
+
+                    <div className="flex flex-col gap-2 items-center">
+                        <div className="flex items-center gap-3">
+                            <ScreenShare className="text-white" size={24} strokeWidth={1.5} />
+                            <p className="text-lg sm:text-xl font-semibold">Aulas práticas e objetivas</p>
                         </div>
-                        <p className="text-xl w-74 text-start">Tenha acesso para sempre ao Feed&Flow e aprenda no seu ritmo.</p>
+                        <p className="text-base sm:text-lg text-center">
+                            Entenda a estratégia por trás de cada decisão, sem enrolação.
+                        </p>
                     </div>
-                    <div className="flex flex-col items-start justify-center gap-2 px-10 py-5 ">
-                        <div className="flex flex-row gap-2">
-                            <FolderPen className="text-white inline" size={24} />
-                            <p className="text-xl font-semibold">Acesso vitalício ao curso</p>
+
+                    <div className="flex flex-col gap-2 items-center">
+                        <div className="flex items-center gap-3">
+                            <FolderPen className="text-white" size={24} strokeWidth={1.5} />
+                            <p className="text-lg sm:text-xl font-semibold">Materiais de apoio</p>
                         </div>
-                        <p className="text-xl w-74 text-start">Tenha acesso para sempre ao Feed&Flow e aprenda no seu ritmo.</p>
+                        <p className="text-base sm:text-lg text-center">
+                            Modelos e referências para aplicar o método com clareza.
+                        </p>
                     </div>
-                    <div className="flex flex-col items-start justify-center gap-2 px-10 py-5 ">
-                        <div className="flex flex-row gap-2">
-                            <MessageCircleQuestionMark className="text-white inline" size={24} />
-                            <p className="text-xl font-semibold">Acesso vitalício ao curso</p>
+
+                    <div className="flex flex-col gap-2 items-center">
+                        <div className="flex items-center gap-3">
+                            <MessageCircleQuestionMark className="text-white" size={24} strokeWidth={1.5} />
+                            <p className="text-lg sm:text-xl font-semibold">Suporte direto</p>
                         </div>
-                        <p className="text-xl w-74 text-start">Tenha acesso para sempre ao Feed&Flow e aprenda no seu ritmo.</p>
+                        <p className="text-base sm:text-lg text-center">
+                            Tire dúvidas com quem realmente entende da sua área.
+                        </p>
                     </div>
                 </div>
-                <p className="text-xl max-w-xl mt-10">Sua técnica já é impecável. Agora é hora de fazer o mundo enxergar isso.</p>
-                <button className="bg-gradiente-dourado max-w-xl mx-auto text-black font-bold py-4 text-xl px-10 rounded-full mt-8 hover:scale-103 cursor-pointer transition-transform ">Quero ser referência no digital</button>
+
+                <p className="text-lg sm:text-xl mt-16 max-w-xl">
+                    Sua técnica já é impecável. Agora é hora de fazer o mundo enxergar isso.
+                </p>
+
+                <button
+                    className="bg-gradiente-dourado text-black font-bold py-4 text-lg sm:text-xl px-10 rounded-full mt-16 hover:scale-105 transition-transform cursor-pointer"
+                    onClick={() => (window.location.href = "https://chk.eduzz.com/4w6flkh6")}
+                >
+                    Quero ser referência no digital
+                </button>
             </div>
-            <img src="/images/foto3.png" alt="Foto Luiza Lima" width={500} height={500} />
-        </div>
-    )
+
+            <img
+                src="/images/foto3.png"
+                alt="Foto Luiza Lima"
+                width={480}
+                height={480}
+                className="object-cover"
+            />
+        </section>
+    );
 }
